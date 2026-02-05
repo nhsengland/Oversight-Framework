@@ -26,15 +26,15 @@ Complete this checklist before publishing code to verify it meets NHS England st
 | **1. Ownership and Licensing** |
 | 1.1 | Code has appropriate license with copyright notice (LICENSE file) | Mandatory | Y | 28-Jan-2026 | |David Connelly |
 | 1.2 | README documents project purpose and scope | Mandatory | Y | 28-Jan-2026 | |David Connelly |
-| 1.3 | README is clear, concise and complete (see template examples) | Y | 28-Jan-2026 | |David Connelly |
+| 1.3 | README is clear, concise and complete (see template examples) | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | 1.4 | MHRA 'software as medical device' assessment completed | Mandatory | ☐ | | | |
 | 1.5 | Designated person/team responsible for ongoing support | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | 1.6 | Security disclosure process defined (SECURITY.md or README) | Mandatory | ☐ | | | |
 | 1.7 | Person assigned to monitor security concerns | Mandatory | ☐ | | | |
-| 1.8 | Project uses semantic versioning (MAJOR.MINOR.PATCH) | Y | 28-Jan-2026 | |David Connelly |
+| 1.8 | Project uses semantic versioning (MAJOR.MINOR.PATCH) | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | 1.9 | Contribution guidelines included (CONTRIBUTING.md) | Recommended | ☐ | | | |
-| 1.10 | Dependencies documented with versions (pyproject.toml) | Y | 28-Jan-2026 | |David Connelly |
-| 1.11 | Code linked to published outputs (papers, reports) | Y | 28-Jan-2026 | |David Connelly |
+| 1.10 | Dependencies documented with versions (pyproject.toml) | Recommended | Y | 28-Jan-2026 | |David Connelly |
+| 1.11 | Code linked to published outputs (papers, reports) | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | **2. Sensitive Information Protection** |
 | 2.1 | No sensitive, personal, secret, or classified data in code | Mandatory | Y | 28-Jan-2026 | |David Connelly |
 | 2.2 | No unreleased policy information | Mandatory | Y | 28-Jan-2026 | |David Connelly |
@@ -72,7 +72,7 @@ Complete this checklist before publishing code to verify it meets NHS England st
 
 Assess your project's [RAP (Reproducible Analytical Pipeline)](https://nhsdigital.github.io/rap-community-of-practice/introduction_to_RAP/levels_of_RAP/) maturity level. The Baseline level is the minimum standard for a RAP.
 
-**Current RAP Level**: __SILVER_____ (Baseline / Silver / Gold)
+**Current RAP Level**: SILVER
 
 ### Baseline RAP - Getting the Fundamentals Right
 
