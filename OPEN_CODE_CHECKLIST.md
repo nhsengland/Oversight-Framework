@@ -24,47 +24,47 @@ Complete this checklist before publishing code to verify it meets NHS England st
 | # | Item | Priority | Completed | Date | Comments | Reviewer |
 |---|------|----------|-----------|------|----------|----------|
 | **1. Ownership and Licensing** |
-| 1.1 | Code has appropriate license with copyright notice (LICENSE file) | Mandatory | ☐ | | | |
-| 1.2 | README documents project purpose and scope | Mandatory | ☐ | | | |
-| 1.3 | README is clear, concise and complete (see template examples) | Recommended | ☐ | | | |
+| 1.1 | Code has appropriate license with copyright notice (LICENSE file) | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 1.2 | README documents project purpose and scope | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 1.3 | README is clear, concise and complete (see template examples) | Y | 28-Jan-2026 | |David Connelly |
 | 1.4 | MHRA 'software as medical device' assessment completed | Mandatory | ☐ | | | |
-| 1.5 | Designated person/team responsible for ongoing support | Recommended | ☐ | | | |
+| 1.5 | Designated person/team responsible for ongoing support | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | 1.6 | Security disclosure process defined (SECURITY.md or README) | Mandatory | ☐ | | | |
 | 1.7 | Person assigned to monitor security concerns | Mandatory | ☐ | | | |
-| 1.8 | Project uses semantic versioning (MAJOR.MINOR.PATCH) | Recommended | ☐ | | | |
+| 1.8 | Project uses semantic versioning (MAJOR.MINOR.PATCH) | Y | 28-Jan-2026 | |David Connelly |
 | 1.9 | Contribution guidelines included (CONTRIBUTING.md) | Recommended | ☐ | | | |
-| 1.10 | Dependencies documented with versions (pyproject.toml) | Recommended | ☐ | | | |
-| 1.11 | Code linked to published outputs (papers, reports) | Recommended | ☐ | | | |
+| 1.10 | Dependencies documented with versions (pyproject.toml) | Y | 28-Jan-2026 | |David Connelly |
+| 1.11 | Code linked to published outputs (papers, reports) | Y | 28-Jan-2026 | |David Connelly |
 | **2. Sensitive Information Protection** |
-| 2.1 | No sensitive, personal, secret, or classified data in code | Mandatory | ☐ | | | |
-| 2.2 | No unreleased policy information | Mandatory | ☐ | | | |
-| 2.3 | No business-sensitive algorithms without approval | Mandatory | ☐ | | | |
-| 2.4 | Written permission obtained for any stored data | Mandatory | ☐ | | | |
-| 2.5 | Service owners aware of code release | Mandatory | ☐ | | | |
-| 2.6 | Data transfers conducted securely (encryption) | Mandatory | ☐ | | | |
-| 2.7 | No credentials (API keys, passwords, tokens) in code or history | Mandatory | ☐ | | | |
-| 2.8 | No secret keys in code or history | Mandatory | ☐ | | | |
-| 2.9 | No SQL addresses or connection strings in code or history | Mandatory | ☐ | | | |
-| 2.10 | Commit messages clear and informative | Recommended | ☐ | | | |
-| 2.11 | No sensitive information in commit messages | Mandatory | ☐ | | | |
-| 2.12 | Git history clean (no previously committed sensitive data) | Mandatory | ☐ | | | |
-| 2.13 | Notebook outputs reviewed and cleared (use `nbstripout`) | Mandatory | ☐ | | | |
-| 2.14 | Configuration separated from analytical code | Recommended | ☐ | | | |
-| 2.15 | Screenshots and figures reviewed for sensitive information | Mandatory | ☐ | | | |
+| 2.1 | No sensitive, personal, secret, or classified data in code | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 2.2 | No unreleased policy information | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 2.3 | No business-sensitive algorithms without approval | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 2.4 | Written permission obtained for any stored data | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 2.5 | Service owners aware of code release | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 2.6 | Data transfers conducted securely (encryption) | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 2.7 | No credentials (API keys, passwords, tokens) in code or history | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 2.8 | No secret keys in code or history | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 2.9 | No SQL addresses or connection strings in code or history | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 2.10 | Commit messages clear and informative | Recommended | Y | 28-Jan-2026 | |David Connelly |
+| 2.11 | No sensitive information in commit messages | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 2.12 | Git history clean (no previously committed sensitive data) | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 2.13 | Notebook outputs reviewed and cleared (use `nbstripout`) | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 2.14 | Configuration separated from analytical code | Recommended | Y | 28-Jan-2026 | |David Connelly |
+| 2.15 | Screenshots and figures reviewed for sensitive information | Mandatory | Y | 28-Jan-2026 | |David Connelly |
 | **3. Repository Management** |
-| 3.1 | Code version controlled using Git | Recommended | ☐ | | | |
-| 3.2 | Code in organization's GitHub account (e.g., nhsengland) | Recommended | ☐ | | | |
+| 3.1 | Code version controlled using Git | Recommended | Y | 28-Jan-2026 | |David Connelly |
+| 3.2 | Code in organization's GitHub account (e.g., nhsengland) | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | **4. Third-Party Tools and Security** |
-| 4.1 | All third-party tools and dependencies identified | Mandatory | ☐ | | | |
-| 4.2 | Third-party tools comply with NCSC Cloud Security Principles | Mandatory | ☐ | | | |
+| 4.1 | All third-party tools and dependencies identified | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 4.2 | Third-party tools comply with NCSC Cloud Security Principles | Mandatory | Y | 28-Jan-2026 | |David Connelly |
 | **5. Code Review and Quality** |
-| 5.1 | Colleague reviewed code for security vulnerabilities | Mandatory | ☐ | | | |
-| 5.2 | Automated security scanning completed (Gitleaks, pre-commit) | Mandatory | ☐ | | | |
-| 5.3 | Code quality review completed | Recommended | ☐ | | | |
-| 5.4 | RAP level assessment completed (see RAP checklist below) | Recommended | ☐ | | | |
-| 5.5 | Code tested in fresh environment with test data | Recommended | ☐ | | | |
-| 5.6 | Unit tests implemented and passing | Recommended | ☐ | | | |
-| 5.7 | Linting and formatting checks pass (`make lint`) | Recommended | ☐ | | | |
+| 5.1 | Colleague reviewed code for security vulnerabilities | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 5.2 | Automated security scanning completed (Gitleaks, pre-commit) | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 5.3 | Code quality review completed | Recommended | Y | 28-Jan-2026 | |David Connelly |
+| 5.4 | RAP level assessment completed (see RAP checklist below) | Recommended | Y | 28-Jan-2026 | |David Connelly |
+| 5.5 | Code tested in fresh environment with test data | Recommended | Y | 28-Jan-2026 | |David Connelly |
+| 5.6 | Unit tests implemented and passing | Recommended | Y | 28-Jan-2026 | |David Connelly |
+| 5.7 | Linting and formatting checks pass (`make lint`) | Recommended | Y | 28-Jan-2026 | |David Connelly |
 
 ---
 
@@ -72,7 +72,7 @@ Complete this checklist before publishing code to verify it meets NHS England st
 
 Assess your project's [RAP (Reproducible Analytical Pipeline)](https://nhsdigital.github.io/rap-community-of-practice/introduction_to_RAP/levels_of_RAP/) maturity level. The Baseline level is the minimum standard for a RAP.
 
-**Current RAP Level**: ___________ (Baseline / Silver / Gold)
+**Current RAP Level**: __SILVER_____ (Baseline / Silver / Gold)
 
 ### Baseline RAP - Getting the Fundamentals Right
 
