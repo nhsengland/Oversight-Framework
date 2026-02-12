@@ -27,7 +27,7 @@ Complete this checklist before publishing code to verify it meets NHS England st
 | 1.1 | Code has appropriate license with copyright notice (LICENSE file) | Mandatory | Y | 28-Jan-2026 | |David Connelly |
 | 1.2 | README documents project purpose and scope | Mandatory | Y | 28-Jan-2026 | |David Connelly |
 | 1.3 | README is clear, concise and complete (see template examples) | Recommended | Y | 28-Jan-2026 | |David Connelly |
-| 1.4 | MHRA 'software as medical device' assessment completed | Mandatory | ☐ | | | |
+| 1.4 | MHRA 'software as medical device' assessment completed | Mandatory | N/A | | | |
 | 1.5 | Designated person/team responsible for ongoing support | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | 1.6 | Security disclosure process defined (SECURITY.md or README) | Mandatory | ☐ | | | |
 | 1.7 | Person assigned to monitor security concerns | Mandatory | ☐ | | | |
