@@ -1,9 +1,6 @@
 MIT License
 
 Copyright (c) 2026 NHS England
-Copyright (c) {{ "now.year"}} NHS England
-Copyright (c) {% now 'utc', '%Y' %} NHS England
-&copy; {{ "now().year" }} Crown Copyright (NHS England)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
