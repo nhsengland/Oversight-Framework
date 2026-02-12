@@ -63,7 +63,7 @@ Complete this checklist before publishing code to verify it meets NHS England st
 | 5.3 | Code quality review completed | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | 5.4 | RAP level assessment completed (see RAP checklist below) | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | 5.5 | Code tested in fresh environment with test data | Recommended | Y | 28-Jan-2026 | |David Connelly |
-| 5.6 | Unit tests implemented and passing | Recommended | Y | 28-Jan-2026 | |David Connelly |
+| 5.6 | Unit tests implemented and passing | Recommended | N | 28-Jan-2026 | |David Connelly |
 | 5.7 | Linting and formatting checks pass (`make lint`) | Recommended | Y | 28-Jan-2026 | |David Connelly |
 
 ---
@@ -72,7 +72,7 @@ Complete this checklist before publishing code to verify it meets NHS England st
 
 Assess your project's [RAP (Reproducible Analytical Pipeline)](https://nhsdigital.github.io/rap-community-of-practice/introduction_to_RAP/levels_of_RAP/) maturity level. The Baseline level is the minimum standard for a RAP.
 
-**Current RAP Level**: SILVER
+**Current RAP Level**: Baseline RAP
 
 ### Baseline RAP - Getting the Fundamentals Right
 
@@ -80,11 +80,11 @@ Assess your project's [RAP (Reproducible Analytical Pipeline)](https://nhsdigita
 
 | # | Requirement | Completed | Notes / Template Support |
 |---|-------------|-----------|-------------------------|
-| B.1 | Data produced by code in an open-source language (Python, R, SQL) | ☐ | Template uses Python |
-| B.2 | Code is version controlled (Git) | ☐ | Use Git from project start |
-| B.3 | Repository includes README.md with clear reproduction steps | ☐ | Template provides README structure |
-| B.4 | Code has been peer reviewed | ☐ | Use GitHub pull requests |
-| B.5 | Code is published in the open and linked to publication (if relevant) | ☐ | See Open Code Checklist above |
+| B.1 | Data produced by code in an open-source language (Python, R, SQL) | Y | Template uses Python |
+| B.2 | Code is version controlled (Git) | Y | Use Git from project start |
+| B.3 | Repository includes README.md with clear reproduction steps | Y | Template provides README structure |
+| B.4 | Code has been peer reviewed | Y | Use GitHub pull requests |
+| B.5 | Code is published in the open and linked to publication (if relevant) | Y | See Open Code Checklist above |
 
 ### Silver RAP - Implementing Best Practice
 
@@ -92,15 +92,15 @@ Assess your project's [RAP (Reproducible Analytical Pipeline)](https://nhsdigita
 
 | # | Requirement | Completed | Notes / Template Support |
 |---|-------------|-----------|-------------------------|
-| S.1 | Outputs produced by code with minimal manual intervention | ☐ | Automate data processing |
-| S.2 | Code well-documented (user guidance, code structure, docstrings) | ☐ | Use NumPy-style docstrings |
-| S.3 | Code well-organised following standard directory format | ☐ | Template provides standard structure |
-| S.4 | Reusable functions and/or classes used where appropriate | ☐ | Modularize code in module files |
-| S.5 | Code adheres to agreed coding standards (e.g., PEP8) | ☐ | Use `ruff` or `black` (included) |
-| S.6 | Pipeline includes testing framework (unit tests, back tests) | ☐ | Use `pytest` (included) |
-| S.7 | Repository includes dependency information | ☐ | Template uses `pyproject.toml` |
-| S.8 | Logs automatically recorded to ensure outputs as expected | ☐ | Use `loguru` (included) |
-| S.9 | Data handled and output in Tidy data format | ☐ | Follow Tidy data principles |
+| S.1 | Outputs produced by code with minimal manual intervention | Y | Automate data processing |
+| S.2 | Code well-documented (user guidance, code structure, docstrings) | Y | Use NumPy-style docstrings |
+| S.3 | Code well-organised following standard directory format | Y | Template provides standard structure |
+| S.4 | Reusable functions and/or classes used where appropriate | Y | Modularize code in module files |
+| S.5 | Code adheres to agreed coding standards (e.g., PEP8) | Y | Use `ruff` or `black` (included) |
+| S.6 | Pipeline includes testing framework (unit tests, back tests) | N | Use `pytest` (included) |
+| S.7 | Repository includes dependency information | Y | Template uses `pyproject.toml` |
+| S.8 | Logs automatically recorded to ensure outputs as expected | Y | Use `loguru` (included) |
+| S.9 | Data handled and output in Tidy data format | Y | Follow Tidy data principles |
 
 ### Gold RAP - Analysis as a Product
 
