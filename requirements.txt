@@ -1,0 +1,56 @@
+# The libraries used by your code should be listed here
+# See https://nhsd-git.digital.nhs.uk/data-services/analytics-service/iuod/rap-community-of-practice/-/blob/master/python/project-structure-and-packaging.md
+
+-e .
+
+# Libraries used for running the NHS Oversight Framework pipeline
+# Package versions updated on 02MAY2025
+# Based on Python version below
+# Python version = 3.12.4
+
+# --- Standard packages ---
+
+# Data manipulation
+numpy==1.26.4  # NOTE - newer versions are available in the internal package repo, but this version worked best with the other packages
+pandas==2.2.0  # NOTE - newer versions are available in the internal package repo, but this version worked best with the other packages
+sidetable==0.9.1
+
+# Excel output
+xlwings==0.30.16
+openpyxl==3.1.5
+pywin32==310
+XlsxWriter==3.2.0
+
+# SQL
+sqlalchemy==2.0.25
+pyodbc==5.0.1
+
+# Testing
+pytest==8.3.5
+pytest-html==4.0.2
+pytest-metadata==3.1.1
+
+# Writing feather files
+pyarrow==19.0.1
+
+# --- Optional packages (uncomment as needed before running file) ---
+
+# Read in SPSS data
+# pyreadstat==1.2.0  # NOTE - this version doesn't seem to be available in the internal package repo? Latest is pyreadstat==1.1.4
+
+# Word outputs
+# python-docx==0.8.11
+# docx-mailmerge==0.5.0
+
+# Image creation
+# pillow==10.2.0  # NOTE - there are two newer versions available (10.2.0, 11.0.0) if needed
+
+# R integration (only if R integration required)
+# rpy2==3.4.5
+
+# --- Additional dependencies of the above packages ---
+
+importlib-resources==6.1.1
+pathlib==1.0.1
+simplegeneric==0.8.1
+tzlocal==5.2
