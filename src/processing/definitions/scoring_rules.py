@@ -140,14 +140,16 @@ def derive_summary_scores_trust(df, df_trust_type):
     # Append final adjusted overall segment to dataframe
     df_segment_scored = pd.concat([df_score_pre_seg, df_adj_seg], ignore_index=True)
 
+    # Step removed as score as RSP is no longer included in the oversight framework
     # Create RSP override segments
-    df_rsp_seg = create_rsp_override_final_segment_metric(df_segment_scored)
+    # df_rsp_seg = create_rsp_override_final_segment_metric(df_segment_scored)
 
+    # Step removed as score as RSP is no longer included in the oversight framework
     # Append RSP segment to dataframe
-    df_all_segments = pd.concat([df_segment_scored, df_rsp_seg], ignore_index=True)
+    # df_all_segments = pd.concat([df_segment_scored, df_rsp_seg], ignore_index=True)
 
     # Append trust type in case needed for any additional processing
-    df_all_segments = (pd.merge(df_all_segments, df_trust_type.set_index("Org_code"),
+    df_all_segments = (pd.merge(df_segment_scored, df_trust_type.set_index("Org_code"),
                                 left_on="providerCode", right_index=True,
                                 how="left"))
 
