@@ -29,8 +29,8 @@ Complete this checklist before publishing code to verify it meets NHS England st
 | 1.3 | README is clear, concise and complete (see template examples) | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | 1.4 | MHRA 'software as medical device' assessment completed | Mandatory | N/A |12-Feb-2026 | |David Connelly |
 | 1.5 | Designated person/team responsible for ongoing support | Recommended | Y | 28-Jan-2026 | |David Connelly |
-| 1.6 | Security disclosure process defined (SECURITY.md or README) | Mandatory | ☐ | | | |
-| 1.7 | Person assigned to monitor security concerns | Mandatory | ☐ | | | |
+| 1.6 | Security disclosure process defined (SECURITY.md or README) | Mandatory | Y | | | |
+| 1.7 | Person assigned to monitor security concerns | Mandatory | Y | | | |
 | 1.8 | Project uses semantic versioning (MAJOR.MINOR.PATCH) | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | 1.9 | Contribution guidelines included (CONTRIBUTING.md) | Recommended | ☐ | | | |
 | 1.10 | Dependencies documented with versions (pyproject.toml) | Recommended | Y | 28-Jan-2026 | |David Connelly |
@@ -200,17 +200,17 @@ This template includes pre-configured security tools in `.pre-commit-config.yaml
 
 | Field | Value |
 |-------|-------|
-| **Project Name** | |
-| **Publication Date** | |
-| **Release Version** | |
+| **Project Name** | Oversight-Framework|
+| **Publication Date** | 26/Mar/2026|
+| **Release Version** | 1.0|
 
 ### Review and Approval
 
 | Review Role | Name | Title | Email | Date of Sign-Off |
 |-------------|------|-------|-------|------------------|
-| Primary Reviewer | | | | |
-| Security Reviewer | | | | |
-| Senior Responsible Owner (SRO) | | | | |
+| Primary Reviewer |Rebecca Debrick |Analyst |rebecca.debrick1@nhs.net |26/03/2026 |
+| Security Reviewer |Luke Mckee |Analyst | luke.mckee1@nhs.net |26/03/2026 |
+| Senior Responsible Owner (SRO)  |David Connelly |Principal analyst |d.connelly@nhs.net |26/03/2026 |
 
 ### Notes and Exceptions
 
