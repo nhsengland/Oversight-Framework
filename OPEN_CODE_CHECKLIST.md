@@ -59,7 +59,7 @@ Complete this checklist before publishing code to verify it meets NHS England st
 | 4.2 | Third-party tools comply with NCSC Cloud Security Principles | Mandatory | Y | 28-Jan-2026 | |David Connelly |
 | **5. Code Review and Quality** |
 | 5.1 | Colleague reviewed code for security vulnerabilities | Mandatory | Y | 28-Jan-2026 | |David Connelly |
-| 5.2 | Automated security scanning completed (Gitleaks, pre-commit) | Mandatory | Y | 28-Jan-2026 | |David Connelly |
+| 5.2 | Automated security scanning completed (Gitleaks, pre-commit) | Mandatory | N | 28-Jan-2026 | |David Connelly |
 | 5.3 | Code quality review completed | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | 5.4 | RAP level assessment completed (see RAP checklist below) | Recommended | Y | 28-Jan-2026 | |David Connelly |
 | 5.5 | Code tested in fresh environment with test data | Recommended | Y | 28-Jan-2026 | |David Connelly |
