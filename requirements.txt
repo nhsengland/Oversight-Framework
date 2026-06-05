@@ -31,7 +31,7 @@ pytest-html==4.0.2
 pytest-metadata==3.1.1
 
 # Writing feather files
-pyarrow==19.0.1
+pyarrow==23.0.1
 
 # --- Optional packages (uncomment as needed before running file) ---
 
